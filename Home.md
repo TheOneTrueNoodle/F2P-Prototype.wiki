@@ -48,19 +48,21 @@ Concept Sketches
 ![image1](https://user-images.githubusercontent.com/73342724/162536352-cc99dccf-b190-422b-8a5c-8d8500bbf986.png)
 ![image7](https://user-images.githubusercontent.com/73342724/162536355-264b12f1-0bd8-431e-8bb7-9f11bb9e4a93.png)
 
-
 Trello
+![image2](https://user-images.githubusercontent.com/73342724/162536488-82994e0c-e3ac-4b90-b076-0f06685c0a06.png)
 
 
 Images for inspiration
-
-
-
-
+![image16](https://user-images.githubusercontent.com/73342724/162536495-030e69a3-270c-4784-8084-11519710075d.png)
+![image14](https://user-images.githubusercontent.com/73342724/162536503-eb806ec0-797c-45ea-927d-35e5e7373a41.png)
+![image13](https://user-images.githubusercontent.com/73342724/162536517-826d51ec-5bef-4518-b2f9-27442a171da6.png)
+![image5](https://user-images.githubusercontent.com/73342724/162536528-90e13d88-d5d9-4cd1-9a2c-dd631aa31a7e.png)
 
 Levelling System
 
+
 Initial levelling system sketch
+![image7](https://user-images.githubusercontent.com/73342724/162536598-e02ef473-93e5-418e-a48d-e2cfe2fb5209.png)
 
 
 
@@ -76,7 +78,12 @@ Economy
 The player can collect coins by killing enemies. Killing a golden enemy rewards the player with more coins. All coins can be spent in the in-game store. The store offers new skins for the player's character. These skins are purely cosmetic and do not add any new features in terms of gameplay. The small enemy gives 1 - 3 gold. The regular enemy gives 1 - 5 gold. The big enemy gives 5 - 10 gold. The gold enemy gives 80 - 120.
 
 In-game Store
+![image17](https://user-images.githubusercontent.com/73342724/162536611-55c1bdd1-e973-46bc-8565-c124f358ea84.png)
 
 Purchasable Skins
+![image10](https://user-images.githubusercontent.com/73342724/162536619-54e74aa7-60c1-4636-8913-d0db2ed87e76.png)
+![image19](https://user-images.githubusercontent.com/73342724/162536644-2ee21448-d2bc-4d1a-af66-be5142c14594.png)
+![image3](https://user-images.githubusercontent.com/73342724/162536646-ed6ab4f5-21f0-418c-a8fc-de19761555a8.png)
+
 
             Waist Coat                           Violence                             Armoured
