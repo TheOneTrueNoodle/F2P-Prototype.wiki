@@ -31,11 +31,9 @@
 * Players wanted high speed combat
 * Player speculated an upgrade to make sword longer
 
-
-
-
 Demo Screenshots
-
+![](https://cdn.discordapp.com/attachments/948566684011225099/950797411876503562/unknown.png)
+![](https://cdn.discordapp.com/attachments/948566684011225099/950797780497076345/unknown.png)
 
 
 Concept Sketches
