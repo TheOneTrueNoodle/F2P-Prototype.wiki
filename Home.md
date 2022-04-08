@@ -1,35 +1,35 @@
 
-Playtest Feedback
-Players didn't have much reason to travel around the map
-Players would like a bigger map
-Players wanted ranged attacks (which we have planned)
-at a certain level, the xp would read 840.0001
-Players would like enemies that take more hits
-Players enjoyed the occasional hoard of enemies
-Player enjoyed the aspect of farming for xp
-Players wanted more buttons options for either attack options or movement options
-Players would accidentally hit upgrades when attacking and levelling up at the same time (which we have planned)
-Players wanted a view that would let them see their character better
-Players felt that the 360 attack range was a bit too much
-Players liked the idea of a forward stab attack
-Players wanted some enemies to do more damage
-Player speculated an enemy that grabs you and the player must dodge in order to escape
-Player speculated regenerating half of total hp when levelling up
-Player speculated having an upgrade option to refill health instead of automated
-Test level needed wall colliders
-Player speculated enemies could drop health potions at random chance
-Players wanted higher enemy spawn rate when levelling
-Player speculated down time to recuperate (which we have planned for letting the player buy cosmetics)
-Player speculated having movable objects that the enemies would need to navigate around (nav mesh obstacle)
-Player speculated seeing damage amount on hit + seeing damage amount as a statistic on upgrade screen to help with upgrade choices
-Player speculated Power Up ability (2x damage for 7 seconds)
-Players wanted a more dramatic dash
-Players wanted other enemy types (which we have planned)
-Players didn't enjoy being able to stand at enemy spawn point
-Player speculated a random crit (Baz)
-Player speculated golden enemies with hella reward (baz)
-Players wanted high speed combat
-Player speculated an upgrade to make sword longer
+* Playtest Feedback
+* Players didn't have much reason to travel around the map
+* Players would like a bigger map
+* Players wanted ranged attacks (which we have planned)
+* at a certain level, the xp would read 840.0001
+* Players would like enemies that take more hits
+* Players enjoyed the occasional hoard of enemies
+* Player enjoyed the aspect of farming for xp
+* Players wanted more buttons options for either attack options or movement options
+* Players would accidentally hit upgrades when attacking and levelling up at the same time (which we have planned)
+* Players wanted a view that would let them see their character better
+* Players felt that the 360 attack range was a bit too much
+* Players liked the idea of a forward stab attack
+* Players wanted some enemies to do more damage
+* Player speculated an enemy that grabs you and the player must dodge in order to escape
+* Player speculated regenerating half of total hp when levelling up
+* Player speculated having an upgrade option to refill health instead of automated
+* Test level needed wall colliders
+* Player speculated enemies could drop health potions at random chance
+* Players wanted higher enemy spawn rate when levelling
+* Player speculated down time to recuperate (which we have planned for letting the player buy cosmetics)
+* Player speculated having movable objects that the enemies would need to navigate around (nav mesh obstacle)
+* Player speculated seeing damage amount on hit + seeing damage amount as a statistic on upgrade screen to help with upgrade choices
+* Player speculated Power Up ability (2x damage for 7 seconds)
+* Players wanted a more dramatic dash
+* Players wanted other enemy types (which we have planned)
+* Players didn't enjoy being able to stand at enemy spawn point
+* Player speculated a random crit (Baz)
+* Player speculated golden enemies with hella reward (baz)
+* Players wanted high speed combat
+* Player speculated an upgrade to make sword longer
 
 
 
