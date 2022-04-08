@@ -42,6 +42,12 @@ Concept Sketches
 ![](https://cdn.discordapp.com/attachments/948566684011225099/950421825362464798/unknown.png)
 ![](https://cdn.discordapp.com/attachments/948566684011225099/950765628493553755/unknown.png)
 ![image12](https://user-images.githubusercontent.com/73342724/162536294-4936dc26-b1f7-4ddc-ac65-e046ce805269.png)
+![image6](https://user-images.githubusercontent.com/73342724/162536324-beda61fe-0f37-48b7-a815-f24e8dedd52d.png)
+![image4](https://user-images.githubusercontent.com/73342724/162536336-cecf97cd-90a5-45cf-bc7c-7f788c2630dc.png)
+![image15](https://user-images.githubusercontent.com/73342724/162536343-a93f10e5-1dc8-4e7a-a22c-03f7c046b1e4.png)
+![image1](https://user-images.githubusercontent.com/73342724/162536352-cc99dccf-b190-422b-8a5c-8d8500bbf986.png)
+![image7](https://user-images.githubusercontent.com/73342724/162536355-264b12f1-0bd8-431e-8bb7-9f11bb9e4a93.png)
+
 
 Trello
 
